@@ -1,0 +1,68 @@
+{
+  "id": "003-japonya",
+  "title": "Japonya neden ada ülkesi? #Shorts",
+  "description": "Japonya, Doğu Asya'da bir takımadadır. Şematik çizim. #countryballs #japonya #coğrafya #shorts",
+  "tags": [
+    "countryballs",
+    "japonya",
+    "coğrafya"
+  ],
+  "scenes": [
+    {
+      "heading": "BİR ADA MI?",
+      "caption": "Japonya tek bir adadan oluşmuyor.",
+      "speech": "Japonya denince tek bir ada aklına geliyorsa şaşırabilirsin.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "JP",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "DÖRT BÜYÜK ADA",
+      "caption": "Hokkaido, Honshu, Shikoku, Kyushu.",
+      "speech": "Japonya'nın dört büyük ana adası Hokkaido, Honshu, Shikoku ve Kyushu.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "JP",
+          "x": 0.35,
+          "y": 0.49,
+          "size": 0.17
+        }
+      ]
+    },
+    {
+      "heading": "TAKIMADA ÜLKESİ",
+      "caption": "Çok sayıda küçük ada da var.",
+      "speech": "Ülke bu büyük adaların yanında çok sayıda küçük adadan oluşuyor.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "JP",
+          "x": 0.65,
+          "y": 0.49,
+          "size": 0.17
+        }
+      ]
+    },
+    {
+      "heading": "PASİFİK'TE BİR ÜLKE",
+      "caption": "Japonya bir takımada devletidir.",
+      "speech": "Bu yüzden Japonya, Doğu Asya'nın takımada ülkelerinden biri.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "JP",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    }
+  ]
+}
