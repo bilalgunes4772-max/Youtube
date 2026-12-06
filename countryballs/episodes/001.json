@@ -1,0 +1,114 @@
+{
+  "id": "001-bogaz",
+  "title": "Türkiye neden iki kıtada? #Shorts",
+  "description": "İstanbul Boğazı, Avrupa ve Asya arasındaki doğal sınırlardan biridir. Harita şematiktir. #countryballs #türkiye #coğrafya #shorts",
+  "tags": [
+    "countryballs",
+    "türkiye",
+    "istanbul",
+    "coğrafya"
+  ],
+  "scenes": [
+    {
+      "heading": "TEK ÜLKE, İKİ KITA!",
+      "caption": "Türkiye'nin iki kıtada toprağı var.",
+      "speech": "Türkiye'nin bir ayağı Avrupa'da, diğer ayağı Asya'da. Peki nasıl?",
+      "map": "strait",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.5,
+          "y": 0.48,
+          "size": 0.23
+        }
+      ],
+      "labels": [
+        {
+          "text": "AVRUPA",
+          "x": 0.24,
+          "y": 0.3
+        },
+        {
+          "text": "ASYA",
+          "x": 0.75,
+          "y": 0.3
+        }
+      ]
+    },
+    {
+      "heading": "İSTANBUL BOĞAZI",
+      "caption": "Boğaz iki yakayı birbirinden ayırır.",
+      "speech": "İstanbul Boğazı, Avrupa ve Asya arasındaki doğal sınırlardan biri.",
+      "map": "strait",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.27,
+          "y": 0.49,
+          "size": 0.15
+        },
+        {
+          "flag": "TR",
+          "x": 0.73,
+          "y": 0.49,
+          "size": 0.15
+        }
+      ],
+      "labels": [
+        {
+          "text": "AVRUPA",
+          "x": 0.24,
+          "y": 0.3
+        },
+        {
+          "text": "ASYA",
+          "x": 0.75,
+          "y": 0.3
+        }
+      ],
+      "arrow": true
+    },
+    {
+      "heading": "BİR KÖPRÜ GİBİ",
+      "caption": "Aynı şehir, iki farklı kıta.",
+      "speech": "İstanbul'un iki kıtada da ilçeleri var. Köprüler ve tüneller iki yakayı birbirine bağlıyor.",
+      "map": "strait",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.21
+        }
+      ],
+      "labels": [
+        {
+          "text": "AVRUPA",
+          "x": 0.24,
+          "y": 0.3
+        },
+        {
+          "text": "ASYA",
+          "x": 0.75,
+          "y": 0.3
+        }
+      ],
+      "bridge": true
+    },
+    {
+      "heading": "İKİ KITA. TEK TÜRKİYE.",
+      "caption": "Sen hangi yakada yaşamak isterdin?",
+      "speech": "İşte Türkiye'nin iki kıtada olmasının sırrı. Sen hangi yakayı seçerdin?",
+      "map": "strait",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.25
+        }
+      ],
+      "bridge": true
+    }
+  ]
+}
