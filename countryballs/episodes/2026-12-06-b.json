@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-06-hollanda",
+  "title": "Hollanda'nın dörtte biri nasıl deniz seviyesinin altında? #Shorts",
+  "description": "Hollanda'nın kara yüzölçümünün yaklaşık yüzde 26'sı ulusal referans su seviyesinin (NAP) altındadır. Setler ve diğer su yapıları taşkın riskini azaltır. Haritalar şematiktir, gerçek sınırları temsil etmez. Kaynaklar: https://www.pbl.nl/correctie-formulering-over-overstromingsrisico-nederland-in-ipcc-rapport\nhttps://www.imf.org/-/media/files/publications/cr/2024/english/1nldea2024005.pdf#page=8\n#countryballs #hollanda #coğrafya #shorts",
+  "tags": [
+    "countryballs",
+    "Hollanda",
+    "coğrafya",
+    "deniz seviyesi"
+  ],
+  "scenes": [
+    {
+      "heading": "DENİZDEN DAHA ALÇAK!",
+      "caption": "Hollanda'nın yaklaşık dörtte biri deniz seviyesinin altında.",
+      "speech": "Hollanda: Evimin denizden daha alçakta olabileceğini biliyor muydun?",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "NL",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "YAKLAŞIK %26",
+      "caption": "Kara yüzölçümünün yaklaşık yüzde 26'sı referans seviyenin altında.",
+      "speech": "Ülkenin kara alanının yaklaşık yüzde yirmi altısı, ulusal referans su seviyesinin altında bulunuyor.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "NL",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "SUYA KARŞI MÜHENDİSLİK",
+      "caption": "Setler ve su yapıları taşkın riskini azaltır.",
+      "speech": "Peki su neden her yeri kaplamıyor? Setler, kumullar ve diğer koruma yapıları taşkın riskini azaltıyor.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "NL",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "COĞRAFYA KADER Mİ?",
+      "caption": "Koruma sistemleri sürekli önem taşıyor.",
+      "speech": "Hollanda için su yönetimi hayati önem taşıyor. Böyle bir yerde yaşamayı tercih eder miydin?",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "NL",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    }
+  ]
+}
