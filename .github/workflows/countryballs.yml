@@ -1,0 +1,52 @@
+name: Countryballs Studio
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'countryballs/**'
+      - '.github/workflows/countryballs.yml'
+  schedule:
+    - cron: '0 9 * * *'
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: youtube-shorts-production
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.event_name != 'schedule' || (vars.COUNTRYBALLS_ENABLED == 'true' && vars.AUTOMATION_ENABLED != 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak fonts-dejavu-core
+          python -m pip install Pillow google-api-python-client google-auth
+      - name: Render a preview
+        if: github.event_name != 'schedule'
+        run: python countryballs/worker.py preview
+      - name: Scheduled upload
+        if: github.event_name == 'schedule'
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          COUNTRYBALLS_ENABLED: ${{ vars.COUNTRYBALLS_ENABLED }}
+          COUNTRYBALLS_PRIVACY: ${{ vars.COUNTRYBALLS_PRIVACY || 'private' }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$SCHEDULE" = "0 16 * * *" ]; then export SLOT=19:00; else export SLOT=12:00; fi
+          python countryballs/worker.py publish
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: countryballs-${{ github.run_id }}
+          path: countryballs-output/
+          if-no-files-found: ignore
+          retention-days: 7
