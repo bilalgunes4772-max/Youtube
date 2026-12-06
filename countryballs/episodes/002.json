@@ -1,0 +1,80 @@
+{
+  "id": "002-bayraklar",
+  "title": "Bu iki bayrak neden birbirine benziyor? #Shorts",
+  "description": "Polonya ve Endonezya bayraklarının renk dizilimi farklıdır. Şematik çizim. #countryballs #bayraklar #shorts",
+  "tags": [
+    "countryballs",
+    "polonya",
+    "endonezya"
+  ],
+  "scenes": [
+    {
+      "heading": "İKİ RENK, İKİ ÜLKE",
+      "caption": "Bu bayraklar birbirine çok benziyor!",
+      "speech": "Polonya ve Endonezya'nın bayraklarına dikkatlice bak.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "PL",
+          "x": 0.26,
+          "y": 0.49,
+          "size": 0.17
+        },
+        {
+          "flag": "ID",
+          "x": 0.74,
+          "y": 0.49,
+          "size": 0.17
+        }
+      ]
+    },
+    {
+      "heading": "POLONYA",
+      "caption": "Üstte beyaz, altta kırmızı.",
+      "speech": "Polonya'nın bayrağında beyaz üstte, kırmızı altta.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "PL",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "ENDONEZYA",
+      "caption": "Üstte kırmızı, altta beyaz.",
+      "speech": "Endonezya'nın bayrağında ise sıralama tam tersine dönüyor.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "ID",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "TERS RENKLER!",
+      "caption": "Şimdi ayırt edebilir misin?",
+      "speech": "İkisini ayırmanın kolay yolu, en üstteki renge bakmak.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "PL",
+          "x": 0.26,
+          "y": 0.49,
+          "size": 0.17
+        },
+        {
+          "flag": "ID",
+          "x": 0.74,
+          "y": 0.49,
+          "size": 0.17
+        }
+      ]
+    }
+  ]
+}
