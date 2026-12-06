@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-06-kahve",
+  "title": "Türk kahvesi nasıl dünya mirası oldu? #Shorts",
+  "description": "Türk kahvesinin hazırlanışı ve sohbet kültürü, 2013 yılında UNESCO Somut Olmayan Kültürel Miras Temsili Listesi'ne kaydedildi. Haritalar şematiktir, gerçek sınırları temsil etmez. Kaynak: https://ich.unesco.org/en/rl/turkish-coffee-culture-and-tradition-00645\nhttps://www.unesco.org/en/articles/turkish-coffee-not-just-drink-culture\n#countryballs #türkkahvesi #kültür #shorts",
+  "tags": [
+    "countryballs",
+    "Türk kahvesi",
+    "UNESCO",
+    "kültür"
+  ],
+  "scenes": [
+    {
+      "heading": "BİR FİNCAN, BİR MİRAS",
+      "caption": "Türk kahvesi sadece bir içecek değil.",
+      "speech": "Türkiye: Benim küçük bir fincanım var ama hikâyesi oldukça büyük!",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "OSMANLI'DAN BUGÜNE",
+      "caption": "16. yüzyılda Osmanlı topraklarına ulaştı.",
+      "speech": "Kahve, on altıncı yüzyılda Osmanlı topraklarına ulaştı ve zamanla sohbet kültürünün parçası oldu.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "CEZVE VE KÖPÜK",
+      "caption": "İnce öğütülür, cezvede hazırlanır.",
+      "speech": "İncecik öğütülen kahve cezvede yavaşça pişirilir. Fincanlar dolunca muhabbet başlar.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.32,
+          "y": 0.49,
+          "size": 0.17
+        },
+        {
+          "flag": "IT",
+          "x": 0.72,
+          "y": 0.49,
+          "size": 0.17
+        }
+      ]
+    },
+    {
+      "heading": "UNESCO • 2013",
+      "caption": "Kültürel miras listesine kaydedildi.",
+      "speech": "İki bin on üçte UNESCO, Türk kahvesi kültürünü ve geleneğini miras listesine ekledi. Sen kahveni nasıl içersin?",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    }
+  ]
+}
