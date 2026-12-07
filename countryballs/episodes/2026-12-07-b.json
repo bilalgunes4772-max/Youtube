@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-07-italya-volkanlari",
+  "title": "İtalya'nın üç ünlü yanardağı: Etna, Stromboli, Vezüv! #Shorts",
+  "description": "Etna ve Stromboli aktif volkanlardır; Vezüv ise sönmüş değil, durgun (quiescent) olarak sınıflandırılır. Volkanların durumları değişebileceği için güncel gözlem bültenleri izlenmelidir. Harita ve karakter yerleşimleri şematiktir. Kaynaklar: https://www.ingv.it/en/ricerca-articoli/ricerca/temi-di-ricerca/dipartimento-vulcani/vulcani-italiani/vulcani-attivi ; https://www.ingv.it/en/Vesuvius-sum",
+  "tags": [
+    "countryballs",
+    "italya",
+    "etna",
+    "stromboli",
+    "vezüv",
+    "volkan",
+    "coğrafya",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "heading": "İTALYA'NIN VOLKANLARI",
+      "caption": "Çizmenin güneyinde volkanik bir dünya!",
+      "speech": "İtalya yalnızca tarihi şehirleriyle değil, volkanlarıyla da dikkat çekiyor. Üç ünlü isme yakından bakalım!",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "IT",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.23
+        }
+      ]
+    },
+    {
+      "heading": "ETNA: SİCİLYA'NIN DEVİ",
+      "caption": "Avrupa kıtasındaki en yüksek aktif volkan.",
+      "speech": "Sicilya'daki Etna, Avrupa kıtasının en yüksek aktif volkanıdır. Bilim insanları onu sürekli gözlemliyor.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "IT",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.23
+        }
+      ]
+    },
+    {
+      "heading": "STROMBOLI: ADA VOLKANI",
+      "caption": "Eolie Adaları'nda, sürekli etkinliğiyle bilinir.",
+      "speech": "Stromboli, Eolie Adaları'nda yer alır. Uzun süredir devam eden patlamalı etkinliğiyle tanınır; davranışı düzenli izlenir.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "IT",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.2
+        }
+      ]
+    },
+    {
+      "heading": "VEZÜV: SESSİZ AMA BİTMİŞ DEĞİL",
+      "caption": "Durgun sınıfında; yeniden etkinleşebilir.",
+      "speech": "Napoli yakınındaki Vezüv'ün son püskürmesi 1944'tür. INGV onu durgun sınıfında tanımlar; bu, yeniden püsküremeyeceği anlamına gelmez.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "IT",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.23
+        }
+      ]
+    }
+  ]
+}
