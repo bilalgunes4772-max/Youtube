@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-07-karagoz",
+  "title": "Karagöz nasıl canlanıyor? Gölge oyununun sırrı! #Shorts",
+  "description": "Karagöz, ışık önünde oynatılan tasvirlerin perdeye düşen gölgeleriyle hayat bulur. UNESCO, Karagöz'ü 2009'da İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi'ne aldı. Şematik Countryballs sahne tasarımıdır; tarihî gösteri görüntüsü değildir. Kaynak: https://ich.unesco.org/en/RL/karagz-turkish-shadow-theatre-00180",
+  "tags": [
+    "countryballs",
+    "karagöz",
+    "gölge oyunu",
+    "türk kültürü",
+    "unesco",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "heading": "PERDEDE BİR GÖLGE!",
+      "caption": "Bir ışık, bir perde… ve Karagöz!",
+      "speech": "Bir ışık düşün, önünde beyaz bir perde. Bir de hareket eden renkli figürler… Karagöz'ün dünyasına hoş geldin!",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "heading": "TASVİRLER SAHNEDE",
+      "caption": "Figürler deriden hazırlanır.",
+      "speech": "Geleneksel tasvirler deve ya da öküz derisinden hazırlanır; çubuklarla ışığın önünde hareket ettirilir.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.28,
+          "y": 0.49,
+          "size": 0.16
+        },
+        {
+          "flag": "TR",
+          "x": 0.72,
+          "y": 0.49,
+          "size": 0.16
+        }
+      ]
+    },
+    {
+      "heading": "KARAGÖZ VE HACİVAT",
+      "caption": "Mizah, taklit ve kelime oyunları!",
+      "speech": "Karagöz ile Hacivat'ın atışmaları; şarkılar, taklitler, bilmeceler ve kelime oyunlarıyla seyirciyi güldürür.",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.28,
+          "y": 0.49,
+          "size": 0.16
+        },
+        {
+          "flag": "TR",
+          "x": 0.72,
+          "y": 0.49,
+          "size": 0.16
+        }
+      ]
+    },
+    {
+      "heading": "UNESCO LİSTESİNDE",
+      "caption": "Karagöz, 2009'da listeye alındı.",
+      "speech": "UNESCO, Karagöz'ü 2009 yılında İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi'ne kaydetti. Perde kapanır, gelenek yaşamaya devam eder!",
+      "map": "abstract",
+      "balls": [
+        {
+          "flag": "TR",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 0.23
+        }
+      ]
+    }
+  ]
+}
